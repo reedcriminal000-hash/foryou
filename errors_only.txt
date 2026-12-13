@@ -1,0 +1,27 @@
+> Task :app:compileDebugKotlin FAILED
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:98:13 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:211:21 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:214:17 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:215:17 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:225:29 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:239:25 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:269:18 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:270:91 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:304:13 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:304:167 Unresolved reference 'sp'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:305:118 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:305:186 Unresolved reference 'sp'.
+C/C++: C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/moonlight/src/main/jni/moonlight-core/callbacks.c:422:10: error: field designator 'logMessage' does not refer to any field in type 'CONNECTION_LISTENER_CALLBACKS' (aka 'struct _CONNECTION_LISTENER_CALLBACKS')
+C/C++: make: *** [C:/Users/hg882/AppData/Local/Android/Sdk/ndk/27.2.12479018/build/../build/core/build-binary.mk:420: C:\Users\hg882\Desktop\HypePlayAndroid3\HypePlayAndroid\moonlight\build\intermediates\cxx\Debug\2z256u23/obj/local/arm64-v8a/objs-debug/moonlight-core/callbacks.o] Error 1
+> Task :moonlight:buildNdkBuildDebug[arm64-v8a] FAILED
+FAILURE: Build completed with 2 failures.
+1: Task failed with an exception.
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+2: Task failed with an exception.
+* What went wrong:
+Execution failed for task ':moonlight:buildNdkBuildDebug[arm64-v8a]'.
+  C++ build system [build] failed while executing:
+  C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/moonlight/src/main/jni/moonlight-core/callbacks.c:422:10: error: field designator 'logMessage' does not refer to any field in type 'CONNECTION_LISTENER_CALLBACKS' (aka 'struct _CONNECTION_LISTENER_CALLBACKS')
+  make: *** [C:/Users/hg882/AppData/Local/Android/Sdk/ndk/27.2.12479018/build/../build/core/build-binary.mk:420: C:\Users\hg882\Desktop\HypePlayAndroid3\HypePlayAndroid\moonlight\build\intermediates\cxx\Debug\2z256u23/obj/local/arm64-v8a/objs-debug/moonlight-core/callbacks.o] Error 1
+BUILD FAILED in 8s

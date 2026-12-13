@@ -1,0 +1,159 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :moonlight:preBuild UP-TO-DATE
+> Task :moonlight:preDebugBuild UP-TO-DATE
+> Task :moonlight:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :moonlight:generateDebugResValues UP-TO-DATE
+> Task :moonlight:generateDebugResources UP-TO-DATE
+> Task :moonlight:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :moonlight:extractDeepLinksDebug UP-TO-DATE
+> Task :moonlight:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :moonlight:compileDebugLibraryResources UP-TO-DATE
+> Task :moonlight:parseDebugLocalResources UP-TO-DATE
+> Task :moonlight:generateDebugRFile UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :moonlight:generateDebugBuildConfig UP-TO-DATE
+> Task :moonlight:javaPreCompileDebug UP-TO-DATE
+> Task :moonlight:compileDebugJavaWithJavac UP-TO-DATE
+> Task :moonlight:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :moonlight:mergeDebugShaders UP-TO-DATE
+> Task :moonlight:compileDebugShaders NO-SOURCE
+> Task :moonlight:generateDebugAssets UP-TO-DATE
+> Task :moonlight:packageDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:l8DexDesugarLibDebug UP-TO-DATE
+> Task :moonlight:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :moonlight:processDebugJavaRes NO-SOURCE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders
+> Task :moonlight:bundleLibRuntimeToDirDebug
+> Task :moonlight:configureNdkBuildDebug[arm64-v8a]
+
+> Task :app:compileDebugKotlin FAILED
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:98:13 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:211:21 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:214:17 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:215:17 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:225:29 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:239:25 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:269:18 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Auth.kt:270:91 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:304:13 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:304:167 Unresolved reference 'sp'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:305:118 Unresolved reference 'Text'.
+e: file:///C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/app/src/main/java/com/hypeplay/cloud/ui/Sessions.kt:305:186 Unresolved reference 'sp'.
+
+> Task :moonlight:buildNdkBuildDebug[arm64-v8a]
+C/C++: C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/moonlight/src/main/jni/moonlight-core/callbacks.c:422:10: error: field designator 'logMessage' does not refer to any field in type 'CONNECTION_LISTENER_CALLBACKS' (aka 'struct _CONNECTION_LISTENER_CALLBACKS')
+C/C++:   422 |         .logMessage = BridgeClLogMessage,
+C/C++:       |         ~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: 1 error generated.
+C/C++: make: *** [C:/Users/hg882/AppData/Local/Android/Sdk/ndk/27.2.12479018/build/../build/core/build-binary.mk:420: C:\Users\hg882\Desktop\HypePlayAndroid3\HypePlayAndroid\moonlight\build\intermediates\cxx\Debug\2z256u23/obj/local/arm64-v8a/objs-debug/moonlight-core/callbacks.o] Error 1
+
+> Task :moonlight:buildNdkBuildDebug[arm64-v8a] FAILED
+
+FAILURE: Build completed with 2 failures.
+
+1: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+2: Task failed with an exception.
+-----------
+* What went wrong:
+Execution failed for task ':moonlight:buildNdkBuildDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: [arm64-v8a] Compile        : moonlight-core <= AudioStream.c
+  [arm64-v8a] Compile        : moonlight-core <= ByteBuffer.c
+  [arm64-v8a] Compile        : moonlight-core <= Connection.c
+  [arm64-v8a] Compile        : moonlight-core <= ConnectionTester.c
+  [arm64-v8a] Compile        : moonlight-core <= ControlStream.c
+  [arm64-v8a] Compile        : moonlight-core <= FakeCallbacks.c
+  [arm64-v8a] Compile        : moonlight-core <= InputStream.c
+  [arm64-v8a] Compile        : moonlight-core <= LinkedBlockingQueue.c
+  [arm64-v8a] Compile        : moonlight-core <= Misc.c
+  [arm64-v8a] Compile        : moonlight-core <= Platform.c
+  [arm64-v8a] Compile        : moonlight-core <= PlatformCrypto.c
+  [arm64-v8a] Compile        : moonlight-core <= PlatformSockets.c
+  [arm64-v8a] Compile        : moonlight-core <= RtpAudioQueue.c
+  [arm64-v8a] Compile        : moonlight-core <= RtpVideoQueue.c
+  [arm64-v8a] Compile        : moonlight-core <= RtspConnection.c
+  [arm64-v8a] Compile        : moonlight-core <= RtspParser.c
+  [arm64-v8a] Compile        : moonlight-core <= SdpGenerator.c
+  [arm64-v8a] Compile        : moonlight-core <= SimpleStun.c
+  [arm64-v8a] Compile        : moonlight-core <= VideoDepacketizer.c
+  [arm64-v8a] Compile        : moonlight-core <= VideoStream.c
+  [arm64-v8a] Compile        : moonlight-core <= oblas_common.c
+  [arm64-v8a] Compile        : moonlight-core <= oblas_lite.c
+  [arm64-v8a] Compile        : moonlight-core <= rs.c
+  [arm64-v8a] Compile        : moonlight-core <= callbacks.c
+  [arm64-v8a] Compile        : moonlight-core <= compress.c
+  [arm64-v8a] Compile        : moonlight-core <= host.c
+  [arm64-v8a] Compile        : moonlight-core <= list.c
+  [arm64-v8a] Compile        : moonlight-core <= packet.c
+  [arm64-v8a] Compile        : moonlight-core <= peer.c
+  [arm64-v8a] Compile        : moonlight-core <= protocol.c
+  [arm64-v8a] Compile        : moonlight-core <= unix.c
+  [arm64-v8a] Compile        : moonlight-core <= win32.c
+  [arm64-v8a] Compile        : moonlight-core <= simplejni.c
+  [arm64-v8a] Compile        : moonlight-core <= callbacks.c
+  
+  C++ build system [build] failed while executing:
+      @echo off
+      "C:\\Users\\hg882\\AppData\\Local\\Android\\Sdk\\ndk\\27.2.12479018\\ndk-build.cmd" ^
+        "NDK_PROJECT_PATH=null" ^
+        "APP_BUILD_SCRIPT=C:\\Users\\hg882\\Desktop\\HypePlayAndroid3\\HypePlayAndroid\\moonlight\\src\\main\\jni\\Android.mk" ^
+        "NDK_APPLICATION_MK=C:\\Users\\hg882\\Desktop\\HypePlayAndroid3\\HypePlayAndroid\\moonlight\\src\\main\\jni\\Application.mk" ^
+        "APP_ABI=arm64-v8a" ^
+        "NDK_ALL_ABIS=arm64-v8a" ^
+        "NDK_DEBUG=1" ^
+        "APP_PLATFORM=android-24" ^
+        "NDK_OUT=C:\\Users\\hg882\\Desktop\\HypePlayAndroid3\\HypePlayAndroid\\moonlight\\build\\intermediates\\cxx\\Debug\\2z256u23/obj" ^
+        "NDK_LIBS_OUT=C:\\Users\\hg882\\Desktop\\HypePlayAndroid3\\HypePlayAndroid\\moonlight\\build\\intermediates\\cxx\\Debug\\2z256u23/lib" ^
+        "PRODUCT_FLAVOR=nonRoot" ^
+        moonlight-core
+    from C:\Users\hg882\Desktop\HypePlayAndroid3\HypePlayAndroid\moonlight
+  C:/Users/hg882/Desktop/HypePlayAndroid3/HypePlayAndroid/moonlight/src/main/jni/moonlight-core/callbacks.c:422:10: error: field designator 'logMessage' does not refer to any field in type 'CONNECTION_LISTENER_CALLBACKS' (aka 'struct _CONNECTION_LISTENER_CALLBACKS')
+    422 |         .logMessage = BridgeClLogMessage,
+        |         ~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  1 error generated.
+  make: *** [C:/Users/hg882/AppData/Local/Android/Sdk/ndk/27.2.12479018/build/../build/core/build-binary.mk:420: C:\Users\hg882\Desktop\HypePlayAndroid3\HypePlayAndroid\moonlight\build\intermediates\cxx\Debug\2z256u23/obj/local/arm64-v8a/objs-debug/moonlight-core/callbacks.o] Error 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+==============================================================================
+
+BUILD FAILED in 8s
+41 actionable tasks: 5 executed, 36 up-to-date

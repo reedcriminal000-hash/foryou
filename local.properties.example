@@ -1,0 +1,4 @@
+# Copy to local.properties. sdk.dir is set by Android Studio automatically.
+# Supabase (same project as the PC app). Defaults below are the PC app's embedded PUBLISHABLE key. Never put sb_secret_ here.
+SUPABASE_URL=https://ykmjwkbiawhulhcatxkk.supabase.co
+SUPABASE_KEY=sb_publishable_ui7keJV_UwC03SG5VH-abg_iobJU1iv
